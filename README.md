@@ -1,5 +1,5 @@
-# Nonogram Solver v7
+# Nonogram v8
 
-From-scratch deterministic solver using weighted line belief propagation, exact support propagation, and bounded search on the remaining uncertain cells.
+[![make.fun](https://img.shields.io/badge/make.fun-nonogram-blue)](https://make.fun/competitions/nonogram-solver-01-run-20261202)
 
-Run `node main.ts` in the contest sandbox, `node main.ts --selftest` for exhaustive DP checks, or `node main.ts --experiment` for reproducible planted-puzzle tests. See NOTES.md for design and measured results.
+Node 22, no dependencies. `node main.ts INPUT OUTPUT`; defaults: MAKEFUN_INPUT_DIR/MAKEFUN_OUTPUT_DIR, then /input and /output. MIT. Verification: NOTES.md.
